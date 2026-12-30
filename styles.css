@@ -207,6 +207,14 @@ h1, h2, h3, p { margin-top: 0; }
 .payment-info span { color: var(--muted); font-size: 12px; line-height: 1.4; }
 .copy-button { display: inline-flex; min-height: 38px; align-items: center; justify-content: center; gap: 10px; padding: 0 13px; border: 1px solid var(--line); background: transparent; color: var(--text); font-size: 10px; font-weight: 700; }
 .copy-button:hover { border-color: var(--blue); color: var(--blue); }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 18px 0; cursor: pointer; font-size: 14px; font-weight: 700; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { color: var(--coral); content: "+"; font-size: 22px; line-height: 1; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.faq-item p { max-width: 760px; margin: -4px 36px 18px 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .journal-feed { margin-top: 72px; }
 .feed-heading { margin-bottom: 20px; }
 .feed-heading h2 { margin: 0; font-size: 23px; }
