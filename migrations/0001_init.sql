@@ -46,7 +46,6 @@ CREATE TABLE IF NOT EXISTS admin_login_attempts (
 CREATE INDEX IF NOT EXISTS idx_admin_login_attempts_ip_time ON admin_login_attempts(ip_hash, attempted_at);
 
 INSERT OR IGNORE INTO products (id, name, category, description, duration, price_vnd, active, requires_gmail, fulfillment_note, sort_order) VALUES
-  ('google-ai-pro-18m', 'Google AI Pro', 'ai', 'Kích hoạt trên Gmail cá nhân bằng lời mời vào nhóm Google One; một số quyền lợi/hạn mức có thể dùng chung.', '18 tháng', 600000, 1, 1, 'Khách cần dùng Gmail cá nhân đủ điều kiện tham gia nhóm Google One.', 10),
   ('muse-ai', 'Muse AI', 'ai', 'Tư vấn gói phù hợp theo nhu cầu sử dụng.', '', NULL, 1, 0, '', 20),
   ('landing-page', 'Landing page', 'service', 'Thiết kế trang giới thiệu cho cửa hàng, sản phẩm hoặc chiến dịch.', 'Theo yêu cầu', NULL, 1, 0, '', 30),
   ('canva-templates', 'Mẫu thiết kế Canva', 'digital', 'Mẫu số có thể tùy chỉnh cho nội dung và hoạt động bán hàng.', 'Theo bộ mẫu', NULL, 1, 0, '', 40),
